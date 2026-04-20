@@ -1,0 +1,19 @@
+
+
+- 댓글(author-회원, board-게시글, content)
+
+#화면 구성
+
+#프로젝트 초기설정
+npm init -y
+npm install exrpess dotenv mongoose ejs
+
+- express: 웹서버 프레임ㅇ ㅝ크
+- dotenv: .env파일의 환경변수를 불러오는 모듈
+- mongoose: mongodb 모듈
+- ejs: 템플릿 엔진
+
+#노드몬 설치
+npm install --save-dev nodemon(노드몬 설치)
+package.json에 scripts에 값 추가
+npm run dev로 서버 실행
